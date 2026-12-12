@@ -1,0 +1,6 @@
+{
+  "runtime": "node_web",
+  "buildCommand": "tar -xzvf game.tar.gz",
+  "startCommand": "node server.js",
+  "port": 3000
+}
